@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "375086908278",
+    "firebase_url": "https://mymediator-6caf6-default-rtdb.firebaseio.com",
+    "project_id": "mymediator-6caf6",
+    "storage_bucket": "mymediator-6caf6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375086908278:android:69e58de5fe01433fb1b057",
+        "android_client_info": {
+          "package_name": "com.amrithaa.mymediator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIKk7ChgK3iLShPoz0RdWhOzWVmmCbRSc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375086908278:android:5a5010dbf1aabcebb1b057",
+        "android_client_info": {
+          "package_name": "com.amrithaa.mymeditor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIKk7ChgK3iLShPoz0RdWhOzWVmmCbRSc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375086908278:android:35c7ea7c745f0789b1b057",
+        "android_client_info": {
+          "package_name": "com.example.mymediator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIKk7ChgK3iLShPoz0RdWhOzWVmmCbRSc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
