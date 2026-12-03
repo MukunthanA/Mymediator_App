@@ -1,0 +1,11 @@
+                                                                          9.h,
+                                                                      desktop:
+                                                                          10.h)),
+
+                                                                    item.amount),
+                                                                style: FontFamilies
+                                                                    .poppinsSemiBold
+                                                                    .copyWith(
+                                                                  fontSize:
+                                                                      responsive
+                                                                          .getValue(
